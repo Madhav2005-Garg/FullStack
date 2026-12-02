@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .con{
+            display:grid;
+            grid-template-columns:repeat(4,1fr);
+            grid-template-rows:repeat(3,1fr);
+            height:94vh;
+            border: 3px solid black;
+            gap: 20px;
+            background-color: blanchedalmond;
+        }
+        .one{
+            grid-column:1/2;
+            grid-row:1/4;
+            /* background-color:blue; */
+            background-image: linear-gradient(blue ,red);
+        }
+        .two{
+            grid-column:2/4;
+            grid-row:1/2;
+            /* background-color:red; */
+            background-image:radial-gradient(circle,red,yellow);
+        }
+        .three{
+            grid-column:4/5;
+            grid-row:1/2;
+            /* background-color:yellow; */
+            background-image:conic-gradient(red, yellow, green, blue, red);
+        }
+        .four{
+            grid-column:2/3;
+            grid-row:2/3;
+            /* background-color:pink; */
+            background-image:linear-gradient(to right,pink,orange);
+        }
+        .five{
+            grid-column:3/4;
+            grid-row:2/3;
+            background-color:green;
+        }
+        .six{
+            grid-column:2/3;
+            grid-row:3/4;
+            background-color:orange;
+        }
+        .seven{
+            grid-column:3/4;
+            grid-row:3/4;
+            background-color:magenta;
+        }
+        .eight{
+            grid-column:4/5;
+            grid-row:2/4;
+            background-color:purple;
+        }
+        @media screen and (max-width: 768px) {
+            .con {
+                grid-template-columns: 1fr;
+                grid-template-rows: auto;
+                height: auto; 
+            }
+            .one, .two, .three, .four, .five, .six, .seven, .eight {
+                grid-column: 1 / -1;
+                grid-row: auto;
+                padding: 20px; 
+            }
+        }
+    </style>
+</head>
+<body>
+    CSS GRID
+    <div class="con">
+        <div class="one">One</div>
+        <div class="two">Two</div>
+        <div class="three">Three</div>
+        <div class="four">Four</div>
+        <div class="five">Five</div>
+        <div class="six">Six</div>
+        <div class="seven">Seven</div>
+        <div class="eight">Eight</div>
+    </div>
+</body>
+</html>

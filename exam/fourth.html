@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color:rgb(227, 223, 202);
+            margin:0;
+        }
+        .con{
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            height:100vh;
+        }
+        .login{
+            display:flex;
+            height:600px;
+            width:900px;
+            border:3px solid black;
+            border-radius:20px;
+            overflow:hidden;
+        }   
+        .left{
+            display:flex;
+            flex-direction:column;
+            justify-content:center;
+            align-items:center;
+            width:40%;
+            height:100%;
+            background-color:rgb(9, 237, 173);
+            padding:10px;
+            position:relative;
+        }
+        p{
+            margin:0;
+        }
+        .logo{
+            position:absolute;
+            top:10px;
+            left:10px;
+        }
+        button{
+            margin-top:40px;
+            border-radius:20px;
+            width:40%;
+            height:40px;    
+        }
+        .right{
+            display:flex;
+            flex-direction:column;
+            justify-content:center;
+            align-items:center;
+            width:60%;
+            height:100%;
+            background-color:white;
+            padding:10px;
+        }
+        input{
+            margin:7px;
+            width:60%;
+            height:40px;
+        }
+    </style>
+</head>
+<body>
+    <div class="con">
+        <div class="login">
+            <div class="left">
+                <h1>Welcome Back!</h1>
+                <p>To keep connected with us please</p>
+                <p> login with your personal info.</p>
+                <button>SIGN IN</button>
+                <div class="logo">O
+                </div>
+            </div>
+            <div class="right">
+                <h2>Create Account</h2>
+                <input type="text" placeholder="Name">
+                <input type="text" placeholder="E-Mail">
+                <input type="text" placeholder="Password">
+                <button>SIGN UP</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

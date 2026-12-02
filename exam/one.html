@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            margin:20px;
+            background-color:rgb(41, 11, 15);
+            color:white;
+        }
+        .bodyy{
+            background-color:rgb(10, 14, 20);
+            border:2px solid black;
+            border-radius:10px;
+            padding:20px;
+            font-weight: bold;
+        }
+        button{
+            padding:8px;   
+        }
+        button:hover{
+            transform:scale(1.1);
+        }
+        .con{
+            display:flex;
+            flex-direction:column;
+            gap:45px;
+        }
+        .button{
+            display:flex;
+            gap:15px;
+        }
+        .trend{
+            display:flex;
+            flex-direction:row;
+            gap:18px;
+            overflow-x:auto;
+        }
+        .t1 { background-color: #e50914; } 
+        .t2 { background-color: #2b7a78; } 
+        .t3 { background-color: #3a6073; } 
+        .t4 { background-color: #d9a7c7; } 
+        .t5 { background-color: #43a047; } 
+        .t6 { background-color: #ffb300; }
+
+        .c6 { background-color: #e50914; } 
+        .c5 { background-color: #2b7a78; } 
+        .c4 { background-color: #3a6073; } 
+        .c3 { background-color: #d9a7c7; } 
+        .c2 { background-color: #43a047; } 
+        .c1 { background-color: #ffb300; }
+
+        .a5 { background-color: #e50914; } 
+        .a6 { background-color: #2b7a78; } 
+        .a1 { background-color: #3a6073; } 
+        .a4 { background-color: #d9a7c7; } 
+        .a3 { background-color: #43a047; } 
+        .a2 { background-color: #ffb300; }
+
+        .trend > div:hover,.contwatch > div:hover , .actmov > div:hover{
+            transform:scale(1.1);
+        }
+        .contwatch{
+            display:flex;
+            flex-direction:row;
+            gap:15px;
+        }
+        .actmov{
+            display:flex;
+            flex-direction:row;
+            gap:15px;
+        }
+        .trend > div , .contwatch > div , .actmov > div{
+            border: 3px solid black;
+            min-width: 200px;
+            height: 80px;
+            border-radius: 10px;
+            display: flex;
+            align-items: flex-end;
+            flex-shrink:0;
+        }
+        @media screen and (min-width: 1201px) {
+            .trend, .contwatch, .actmov {
+                flex-direction: column;
+                gap: 10px;
+            }
+            .trend > div, .contwatch > div, .actmov > div {
+                width: 110px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="con">
+    <div class="head">
+        <p style="font-size: 35px;"><b>Midnight Horizon</b></p> 
+        <p style="font-size: 20px;">A standard astronaut must choose between saving her crew or completing humanity's last mission before the signal fades forever.</p><br><br>
+        <div class="button">
+            <button>Play</button>
+            <button>More Info</button>
+        </div>
+    </div>
+    <div class="bodyy">
+        <p style="font-size: 20px;">Trending Movies</p>
+        <div class="trend">
+            <div class="t1">Verity</div>
+            <div class="t2">Digger</div>
+            <div class="t3">Resident Evil</div>
+            <div class="t4">Heart of the Beast</div>
+            <div class="t5">Mirzapur</div>
+            <div class="t5">Mirzapur</div>
+            <div class="t6">Doraemon: New Nobita and the Castle of the Undersea Devil</div>
+        </div>
+        <br>
+        <p style="font-size: 20px;">Continue Watching</p>
+        <div class="contwatch"> 
+            <div class="c1">Fifty Shades of Grey</div>
+            <div class="c2">365 Days</div>
+            <div class="c3">Lust Stories</div>
+            <div class="c4">Final Destination 3</div>
+            <div class="c5">X-Hamster.com</div>
+            <div class="c6">Titanic</div>
+        </div>
+        <br>
+        <p style="font-size: 20px;">Action Movies</p>
+        <div class="actmov">
+            <div class="a1">Main hoon Lucky The Racer</div>
+            <div class="a2">Bahubali</div>
+            <div class="a3">Avengers: Endgame</div>
+            <div class="a4">The Killer</div>
+            <div class="a5">RRR</div>
+            <div class="a6">Dhurandhar</div>
+        </div>
+    </div>
+    </div>
+</body>
+</html>
